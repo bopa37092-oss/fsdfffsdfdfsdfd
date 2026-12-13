@@ -1,0 +1,25 @@
+name: Build jar
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: |
+            17
+            21
+      - name: Build
+        run: |
+          chmod +x gradlew
+          ./gradlew assemble --no-daemon --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AdaptiveStalker-jar
+          path: build/libs/*.jar
