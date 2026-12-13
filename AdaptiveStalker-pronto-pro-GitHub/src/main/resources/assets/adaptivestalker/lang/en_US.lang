@@ -1,0 +1,40 @@
+itemGroup.adaptivestalker=Adaptive Stalker
+entity.AdaptiveStalker.name=Adaptive Stalker
+item.adaptiveCore.name=Adaptive Core
+item.adaptiveTracker.name=Stalker Tracker
+item.hunterBlade.name=Hunter's Blade
+
+tooltip.adaptivestalker.core=It still pulses, learning.
+tooltip.adaptivestalker.tracker=Right click: shows distance and direction of the Stalker
+tooltip.adaptivestalker.blade1=Forged from what it left behind.
+tooltip.adaptivestalker.blade2=The Stalker struggles to adapt to it.
+
+damage.adaptivestalker.melee=melee hits
+damage.adaptivestalker.projectile=projectiles
+damage.adaptivestalker.fire=fire
+damage.adaptivestalker.explosion=explosions
+damage.adaptivestalker.fall=falls
+damage.adaptivestalker.drown=drowning
+damage.adaptivestalker.magic=magic and potions
+damage.adaptivestalker.other=environmental damage
+
+ability.adaptivestalker.gills=breathe underwater
+ability.adaptivestalker.fireproof=ignore fire and lava
+ability.adaptivestalker.feather=ignore falls
+ability.adaptivestalker.blastproof=ignore explosions
+ability.adaptivestalker.ranged=attack from range
+ability.adaptivestalker.dig=dig through blocks
+ability.adaptivestalker.pillar=build pillars to climb
+ability.adaptivestalker.teleport=teleport
+ability.adaptivestalker.leap=leap at its prey
+ability.adaptivestalker.webwalk=walk through cobwebs
+
+msg.adaptivestalker.resist=The Stalker is getting used to: %s
+msg.adaptivestalker.learned=The Stalker learned to: %s
+msg.adaptivestalker.evolved=The Stalker evolved to stage %s...
+msg.adaptivestalker.tracker.none=No Stalker can be sensed nearby.
+msg.adaptivestalker.tracker.found=Stalker %s blocks away (%s) - stage %s
+msg.adaptivestalker.cmd.spawned=Something has started hunting you...
+msg.adaptivestalker.cmd.nospace=Could not find a place to spawn it. Try again.
+msg.adaptivestalker.cmd.reset=%s Stalker(s) forgot everything.
+msg.adaptivestalker.cmd.killed=%s Stalker(s) removed.

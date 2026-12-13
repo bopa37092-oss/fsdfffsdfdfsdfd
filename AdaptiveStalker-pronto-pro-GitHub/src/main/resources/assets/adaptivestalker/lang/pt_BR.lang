@@ -1,0 +1,40 @@
+itemGroup.adaptivestalker=Adaptive Stalker
+entity.AdaptiveStalker.name=Perseguidor Adaptativo
+item.adaptiveCore.name=Núcleo Adaptativo
+item.adaptiveTracker.name=Rastreador do Perseguidor
+item.hunterBlade.name=Lâmina do Caçador
+
+tooltip.adaptivestalker.core=Ainda pulsa, aprendendo.
+tooltip.adaptivestalker.tracker=Clique direito: mostra distância e direção do Perseguidor
+tooltip.adaptivestalker.blade1=Forjada com o que ele deixou para trás.
+tooltip.adaptivestalker.blade2=Ele tem muito mais dificuldade de se adaptar a ela.
+
+damage.adaptivestalker.melee=golpes corpo a corpo
+damage.adaptivestalker.projectile=projéteis
+damage.adaptivestalker.fire=fogo
+damage.adaptivestalker.explosion=explosões
+damage.adaptivestalker.fall=quedas
+damage.adaptivestalker.drown=afogamento
+damage.adaptivestalker.magic=magia e poções
+damage.adaptivestalker.other=dano ambiental
+
+ability.adaptivestalker.gills=respirar debaixo d'água
+ability.adaptivestalker.fireproof=ignorar fogo e lava
+ability.adaptivestalker.feather=ignorar quedas
+ability.adaptivestalker.blastproof=ignorar explosões
+ability.adaptivestalker.ranged=atacar à distância
+ability.adaptivestalker.dig=cavar através de blocos
+ability.adaptivestalker.pillar=construir pilares para subir
+ability.adaptivestalker.teleport=se teletransportar
+ability.adaptivestalker.leap=saltar sobre a presa
+ability.adaptivestalker.webwalk=atravessar teias
+
+msg.adaptivestalker.resist=O Perseguidor está se acostumando com: %s
+msg.adaptivestalker.learned=O Perseguidor aprendeu a: %s
+msg.adaptivestalker.evolved=O Perseguidor evoluiu para o nível %s...
+msg.adaptivestalker.tracker.none=Nenhum Perseguidor sente-se por perto.
+msg.adaptivestalker.tracker.found=Perseguidor a %s blocos (%s) - nível %s
+msg.adaptivestalker.cmd.spawned=Algo começou a te caçar...
+msg.adaptivestalker.cmd.nospace=Não achei um lugar para ele nascer. Tente de novo.
+msg.adaptivestalker.cmd.reset=%s Perseguidor(es) esqueceram tudo.
+msg.adaptivestalker.cmd.killed=%s Perseguidor(es) removidos.
